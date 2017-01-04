@@ -17,5 +17,3 @@ Note: the project planning phase constitutes 40% of your final project's grade. 
  * This is the main task of this planning phase.
  * The ProductBacklog should be created as a GitHub Project as shown in this [reference Backlog](https://github.com/Openu22916/example-project/projects).
  * Carefully read and follow the guidelines attached to that reference Backlog.
-
-* [[Project Vision|ProjectVision]]
