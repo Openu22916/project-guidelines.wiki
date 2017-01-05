@@ -6,27 +6,29 @@ During stage 1 of the project, you sent your adviser a project proposal. If your
 ## Project planning (stage 2)
 Note: the project planning stage constitutes 30% of your final project's grade. The grade is given based on the quality of your planning, and also for *following the guidelines* that are listed here, therefore you should read them carefully.
 
-### Repository setup
+### (1) Repository setup
 Each team will have a **single** GitHub repository for the project. Note that by team we also mean a single student.
 
 * Each team should fill-in [this Google form](https://goo.gl/forms/BUpVLBbJ0HlYAxYi2). After filling-in the form, we will create a repository for the team within this GitHub organization (it may take a few days).
 
-### Update README.md
+### (2) Update README.md
 In GitHub, the file README.md is the starting point for someone who wishes to learn about your project.
 * Update the README.md file of your project with a **short summary** of your project's proposal. You are encouraged to learn about [GitHub Markdown](https://guides.github.com/features/mastering-markdown/) for styling your text.
 
-### Create a ProductBacklog
+### (3) Create a ProductBacklog
 This is the main task of the planning stage. The ProductBacklog is a list of functional and non-functional requirements (stories), that when turned into functionality, will deliver the vision.
 
  * The ProductBacklog should be created as a **GitHub Project** as shown in this [reference Backlog](https://github.com/Openu22916/example-project/projects).
  * Carefully read and follow the guidelines attached to that reference Backlog.
 
 ### How to define a ProductBacklog for SPI and GitHub analysis projects?
-The definition of the ProductBacklog for the first type of project, where a software product should be developed, is probably more understood. We add here some guidelines for the 2 other project types.
+The definition of the ProductBacklog for the first type of project, where a software product should be developed, is probably more understood. But what is the meaning of "user stories" in the context of the 2 other project types?
 
-#### ProductBacklog for the GitHub analysis project
-TBD
-#### ProductBacklog for the SPI project
-TBD
+Hint: to answer that question, you should first understand who your users are.
 
+## Sprint development (stage 3)
+In this stage you will implement the stories of Sprint 1. Move to that stage only after your adviser has approved Stage 2.
+
+## Project presentation (stage 4)
+In this last stage you will present your project. More guidelines to come...
 
