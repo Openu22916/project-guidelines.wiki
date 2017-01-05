@@ -16,6 +16,17 @@ In GitHub, the file README.md is the starting point for someone who wishes to le
 * Update the README.md file of your project with a **short summary** of your project's proposal. You are encouraged to learn about [GitHub Markdown](https://guides.github.com/features/mastering-markdown/) for styling your text.
 
 ### Create a ProductBacklog
-This is the main task of the planning stage.
- * The ProductBacklog should be created as a GitHub Project as shown in this [reference Backlog](https://github.com/Openu22916/example-project/projects).
+This is the main task of the planning stage. The ProductBacklog is a list of functional and non-functional requirements (stories), that when turned into functionality, will deliver the vision.
+
+ * The ProductBacklog should be created as a **GitHub Project** as shown in this [reference Backlog](https://github.com/Openu22916/example-project/projects).
  * Carefully read and follow the guidelines attached to that reference Backlog.
+
+### How to define a ProductBacklog for SPI and GitHub analysis projects?
+The definition of the ProductBacklog for the first type of project, where a software product should be developed, is probably more understood. We add here some guidelines for the 2 other project types.
+
+#### ProductBacklog for the GitHub analysis project
+TBD
+#### ProductBacklog for the SPI project
+TBD
+
+
