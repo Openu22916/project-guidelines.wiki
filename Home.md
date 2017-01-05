@@ -27,14 +27,16 @@ We are asking you to take an agile approach and produce those diagrams that will
 
 In principle, the produced artifacts should be placed in the project's Wiki. You may also attach artifacts to a specific Issue of a user story.
 
-### How to define a ProductBacklog for SPI and GitHub analysis projects?
-The definition of the ProductBacklog for the first type of project, where a software product should be developed, is probably more understood. But what is the meaning of "user stories" in the context of the 2 other project types?
+### Some notes about projects 2,3
+The above mentioned guidelines are expressed in a terminolofy that is more "natural" and understood to the first type of the project - developing a software product. You may wonder how these guidelines fit with the other 2 types, namely, investigating an existing GitHub project (type 2), and conducting a software process improvement (SPI) project (type 3).
 
-Hint: to answer that question, you should first understand who your users are.
+The general answer is that also for those project types, a ProductBacklog is of course relevant, and also the use of software engineering methods for planning and communication. You should understand what "user stories" means in your context (who are your users?) and this will lead you to the correct planning.
+
+We will add more clarifications about that during the class and also document them here.
 
 ## Sprint development (stage 3)
 In this stage you will implement the stories of Sprint 1. Move to that stage only after your adviser has approved Stage 2.
 
-## Project presentation (stage 4)
+## Project closure (stage 4)
 In this last stage you will present your project. More guidelines to come...
 
