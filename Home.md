@@ -1,5 +1,4 @@
-# Guidelines for the final project 22916
-
+# Guidelines for the course's project
 ## Project proposal (stage 1)
 During stage 1 of the project, you sent your adviser a project proposal. If your proposal was approved you may continue to the second stage that is described below.
 
@@ -20,6 +19,13 @@ This is the main task of the planning stage. The ProductBacklog is a list of fun
 
  * The ProductBacklog should be created as a **GitHub Project** as shown in this [reference Backlog](https://github.com/Openu22916/example-project/projects).
  * Carefully read and follow the guidelines attached to that reference Backlog.
+
+### (4) Using appropriate software engineering planning methods
+You are requested to make an appropriate use of software engineering methods that were taught in class during the planning stage. These mainly include requirement engineering methods, and architecture/design methods. The use of testing methods is also relevant, mostly in defining acceptance tests for the stories.
+
+We are asking you to take an agile approach and produce those diagrams that will help you to produce the best ProductBacklog and to communicate the system to be developed to other stakeholders (including you and us). It is your task to go over the learning materials and search for those methods that fit your specific case.
+
+In principle, the produced artifacts should be placed in the project's Wiki. You may also attach artifacts to a specific Issue of a user story.
 
 ### How to define a ProductBacklog for SPI and GitHub analysis projects?
 The definition of the ProductBacklog for the first type of project, where a software product should be developed, is probably more understood. But what is the meaning of "user stories" in the context of the 2 other project types?
