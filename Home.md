@@ -37,6 +37,13 @@ We will add more clarifications about that during the class and also document th
 ## Sprint development (stage 3)
 In this stage you will implement the stories of Sprint 1. Move to that stage only after your adviser has approved Stage 2.
 
+Notes:
+* Make sure that project's artifacts such as ProductBacklog, README, Diagrams, etc. are synchronized with the actual development.
+* You work with GitHub should be continuous. In particular, do not commit your code a few days before the end of the project, but do it on a daily (or weekly) basis.
+* Use GitHub features wisely. For example, add comments to issues to reflect decisions made during the development, link commit comments to issues, create labels that you actually need.
+
+Remember: the goal is not to produce the best product but to use best software engineering practices, so make sure that you pay attention to SE practices using the development.  
+
 ## Project closure (stage 4)
 In this last stage you will present your project. More guidelines to come...
 
