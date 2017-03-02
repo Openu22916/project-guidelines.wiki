@@ -55,6 +55,10 @@ And now to the details.
 ### Organizing your GitHub repository
 * **Polish your README file**. Note that this file is the **starting point** for someone who is interested in your project. Make sure it is well written, e.g., divided into logical sections, and that it contains the relevant material based on your project's type. The README should also provide links to other materials related to project's documentation (e.g., diagrams, explanations about algorithms, about SE methods that you used, etc.)
 * **Updated ProductBacklog**. Make sure your ProductBacklog is updated and reflects the current state of development. Note that the ProductBacklog should be updated **during the project** and not only by the end of it.
-* **Process documentation**. Create Wiki page/s describing the methods you used to make your work on the project more effective. This includes a summary of the software engineering (SE) methods practiced in the project (relevant to project of type 1), how you used GitHub for project management, planning methods, communication methods, etc. 
+* **Process documentation**. Create Wiki page/s describing the methods you used to make your work on the project more effective. This includes a summary of the software engineering (SE) methods practiced in the project, how you used GitHub for the project, planning methods, communication methods, etc. Naturally, SE methods are more relevant to project 1, but note that some methods such as describing stakeholders in a use case diagram are also relevant to other projects.
+* **Product documentation**.
+
+** The final presentation file **
+ 
 
 
