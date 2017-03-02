@@ -53,12 +53,22 @@ Closing the projects means:
 And now to the details.
 
 ### Organizing your GitHub repository
-* **Polish your README file**. Note that this file is the **starting point** for someone who is interested in your project. Make sure it is well written, e.g., divided into logical sections, and that it contains the relevant material based on your project's type. The README should also provide links to other materials related to project's documentation (e.g., diagrams, explanations about algorithms, about SE methods that you used, etc.)
+* **Polish your README file**. Note that this file is the **starting point** for someone who is interested in your project. Make sure it is well written, e.g., divided into logical sections, and that it contains the relevant material based on your project's type. For project 1, the README should include: about the tool, detailed installation guidelines, how to use the tool, tips for maintainers, e.g., key classes and methods. For other projects, the README should summarize the project and the work done including links to key artifacts.
 * **Updated ProductBacklog**. Make sure your ProductBacklog is updated and reflects the current state of development. Note that the ProductBacklog should be updated **during the project** and not only by the end of it.
-* **Process documentation**. Create Wiki page/s describing the methods you used to make your work on the project more effective. This includes a summary of the software engineering (SE) methods practiced in the project, how you used GitHub for the project, planning methods, communication methods, etc. Naturally, SE methods are more relevant to project 1, but note that some methods such as describing stakeholders in a use case diagram are also relevant to other projects.
-* **Product documentation**.
+* **Documentation**. Create Wiki page/s describing the methods you used to make your work on the project more effective. This includes a summary of the software engineering (SE) methods practiced in the project including diagrams if they exist, how you used GitHub for the project, planning methods, communication methods, etc. Naturally, SE methods are more relevant to project 1, but note that some methods such as describing stakeholders in a use case diagram are also relevant to other projects. Whenever possible, provide links to relevant artifacts. For example, if you describe the unit testing done in the project, link to relevant locations in the code.
+* **External artifacts**. You should include in the repository any key artifacts that were produced and used during the project even if they were not listed above.
 
-** The final presentation file **
+### The final presentation file
+You should create a single PPT file summarizing your project, with the following general structure, that you may refine according to your project's context:
+* Introduction and motivation
+* Planning
+* Execution (Development)
+* Results
+* Conclusions
+
+Prepare a presentation for a 30-40 minute talk. It sounds reasonable to have around 30 slides.
+
+Note: we are considering a different presentation format this semester, where some of the teams will not have "live" presentation of the project, and their project will be checked "offline". You will be notified about that later on, and in any case, it should not affect your preparation.
  
 
 
