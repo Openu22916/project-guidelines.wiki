@@ -28,9 +28,9 @@ We are asking you to take an agile approach and produce those diagrams that will
 In principle, the produced artifacts should be placed in the project's Wiki. You may also attach artifacts to a specific Issue of a user story.
 
 ### Some notes about projects 2,3
-The above mentioned guidelines are expressed in a terminolofy that is more "natural" and understood to the first type of the project - developing a software product. You may wonder how these guidelines fit with the other 2 types, namely, investigating an existing GitHub project (type 2), and conducting a software process improvement (SPI) project (type 3).
+The above mentioned guidelines are expressed in a terminology that is more "natural" and understood to the first type of the project - developing a software product. You may wonder how these guidelines fit with the other 2 types, namely, investigating an existing GitHub project (type 2), and conducting a software process improvement (SPI) project (type 3).
 
-The general answer is that also for those project types, a ProductBacklog is of course relevant, and also the use of software engineering methods for planning and communication. You should understand what "user stories" means in your context (who are your users?) and this will lead you to the correct planning.
+The general answer is that also for those project types, a ProductBacklog is of course relevant, and also the use of software engineering methods for planning and communication. You should understand what "user stories" mean in your context (who are your users?) and this will lead you to the correct planning.
 
 We will add more clarifications about that during the class and also document them here.
 
@@ -45,5 +45,16 @@ Notes:
 Remember: the goal is not to produce the best product but to use best software engineering practices, so make sure that you pay attention to SE practices using the development.  
 
 ## Project closure (stage 4)
-In this last stage you will present your project. More guidelines to come...
+Closing the projects means:
+
+1. Organize your GitHub project's repository as explained below.
+1. Create a final presentation (PPT) file.
+
+And now to the details.
+
+### Organizing your GitHub repository
+* **Polish your README file**. Note that this file is the **starting point** for someone who is interested in your project. Make sure it is well written, e.g., divided into logical sections, and that it contains the relevant material based on your project's type. The README should also provide links to other materials related to project's documentation (e.g., diagrams, explanations about algorithms, about SE methods that you used, etc.)
+* **Updated ProductBacklog**. Make sure your ProductBacklog is updated and reflects the current state of development. Note that the ProductBacklog should be updated **during the project** and not only by the end of it.
+* **Process documentation**. Create Wiki page/s describing the methods you used to make your work on the project more effective. This includes a summary of the software engineering (SE) methods practiced in the project (relevant to project of type 1), how you used GitHub for project management, planning methods, communication methods, etc. 
+
 
