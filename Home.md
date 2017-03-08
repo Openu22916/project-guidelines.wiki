@@ -34,6 +34,8 @@ The general answer is that also for those project types, a ProductBacklog is of 
 
 We will add more clarifications about that during the class and also document them here.
 
+* Read [[here|ProjectPlanningComments]]  about comments sent to students while checking the planning phase so you can learn from the mistakes of others.
+
 ## Sprint development (stage 3)
 In this stage you will implement the stories of Sprint 1. Move to that stage only after your adviser has approved Stage 2.
 
