@@ -68,7 +68,7 @@ You should create a single PPT file summarizing your project, with the following
 * Results
 * Conclusions
 
-Prepare a presentation for a 30-40 minute talk. It sounds reasonable to have around 30 slides.
+Prepare a presentation for a 30 minute talk. It sounds reasonable to have around 30 slides (at most).
 
 Note: we are considering a different presentation format this semester, where some of the teams will not have "live" presentation of the project, and their project will be checked "offline". You will be notified about that later on, and in any case, it should not affect your preparation.
  
